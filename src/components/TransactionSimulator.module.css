@@ -1,0 +1,69 @@
+.wrap { margin-top: 32px; }
+
+.title {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 18px; font-weight: 700; margin-bottom: 4px;
+}
+.title svg { color: var(--accent-light); }
+.subtitle { font-size: 13px; color: var(--text-muted); margin-bottom: 16px; }
+
+.inputArea { display: flex; flex-direction: column; gap: 12px; }
+
+.textarea {
+  resize: vertical; min-height: 120px; line-height: 1.6;
+  font-size: 12px;
+}
+
+.sampleBtns { display: flex; gap: 8px; }
+
+.result {
+  margin-top: 20px; padding: 20px;
+  background: var(--bg-card); border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.resultHeader {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-bottom: 16px;
+}
+.resultHeader h3 { font-size: 16px; font-weight: 700; }
+
+.changes { margin-bottom: 16px; }
+.changes h4, .gasInfo h4, .warnings h4, .explanation h4 {
+  font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px;
+  color: var(--text-muted); margin-bottom: 8px;
+}
+
+.changeRow {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 10px 14px; margin-bottom: 4px;
+  border-radius: var(--radius-sm); font-family: var(--font-mono); font-size: 14px;
+}
+.in { background: var(--risk-low-bg); }
+.in .changeAmount { color: var(--risk-low); font-weight: 600; }
+.out { background: var(--risk-high-bg); }
+.out .changeAmount { color: var(--risk-high); font-weight: 600; }
+.changeToken { color: var(--text-primary); font-weight: 600; }
+
+.gasInfo {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px;
+}
+.gasItem {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 10px 14px; background: var(--bg-secondary); border-radius: var(--radius-sm);
+}
+.gasLabel { font-size: 11px; color: var(--text-muted); text-transform: uppercase; }
+.gasValue { font-size: 14px; font-weight: 600; font-family: var(--font-mono); }
+
+.warnings { margin-bottom: 16px; }
+.warningItem {
+  padding: 10px 14px; margin-bottom: 4px;
+  background: var(--risk-critical-bg); border-radius: var(--radius-sm);
+  font-size: 13px; color: var(--risk-critical); border-left: 3px solid var(--risk-critical);
+}
+
+.explanation {
+  padding: 14px 16px; background: rgba(108, 92, 231, 0.05);
+  border-left: 3px solid var(--accent); border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+.explanation p { font-size: 13px; line-height: 1.7; color: var(--text-secondary); }

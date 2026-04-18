@@ -1,0 +1,13 @@
+.badge {
+  cursor: default;
+  transition: transform 0.15s ease;
+}
+.badge:hover {
+  transform: scale(1.05);
+}
+.icon {
+  font-size: 12px;
+}
+.sm { font-size: 10px; padding: 2px 8px; }
+.md { font-size: 11px; }
+.lg { font-size: 13px; padding: 6px 14px; }

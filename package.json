@@ -1,0 +1,17 @@
+{
+  "name": "ai-wallet-assistant",
+  "version": "1.0.0",
+  "description": "AI Wallet Assistant for Transaction Understanding and Risk Awareness",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "ethers": "^6.11.0"
+  }
+}

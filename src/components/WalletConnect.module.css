@@ -1,0 +1,64 @@
+.connectBtn {
+  padding: 10px 24px;
+  font-size: 14px;
+}
+
+.connected {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 6px 6px 6px 16px;
+}
+
+.accountInfo {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.balanceWrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.ethIcon {
+  color: var(--accent-light);
+  font-size: 16px;
+}
+
+.balance {
+  color: var(--text-primary);
+}
+
+.addressWrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+  animation: pulse-low 2s infinite;
+}
+
+.address {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.disconnectBtn {
+  font-size: 12px;
+}
